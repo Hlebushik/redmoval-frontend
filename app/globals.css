@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@plugin "daisyui";
 
 :root {
   --background: #ffffff;
@@ -10,6 +11,10 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --color-red-custom: #872341;
+  --color-blue-custom: #09122C;
+  --color-whitish: #F7EED3;
+  --color-peach: #FFB4A2;
 }
 
 @media (prefers-color-scheme: dark) {
